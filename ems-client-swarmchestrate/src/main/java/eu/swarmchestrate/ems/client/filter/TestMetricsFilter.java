@@ -17,7 +17,7 @@ import org.springframework.stereotype.Service;
 import java.time.LocalTime;
 
 @Slf4j
-@Service
+//@Service
 public class TestMetricsFilter implements IMetricsFilter, InitializingBean {
 
     @Override
